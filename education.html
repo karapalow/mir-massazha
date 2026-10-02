@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta http-equiv="Content-Security-Policy" content="default-src 'self'; base-uri 'self'; object-src 'none'; frame-src 'self' https://mirbonus.bitrix24site.ru; img-src 'self' data: https:; style-src 'self' 'unsafe-inline' https:; script-src 'self' https:; connect-src 'self' https:; upgrade-insecure-requests">
   <meta name="referrer" content="strict-origin-when-cross-origin">
-  <meta name="description" content="Международная Академия Массажного Искусства МИР — обучение специалистов по восстановлению организма. 16 лечебных методик, 6 диагностических систем, практика на пациентах.">
+  <meta name="description" content="Академия МИР — обучение лечить людей: 16 методик, 6 диагностик, практика на пациентах. 4500+ выпускников, 35+ клиник, 7 поколений мастеров.">
   <meta property="og:title" content="Обучение — Академия МИР">
   <meta property="og:description" content="Профессиональные программы и семинары по системе восстановления МИР.">
   <meta property="og:type" content="website">
@@ -23,11 +23,12 @@
       </a>
       <nav class="nav">
         <ul class="nav__list">
-          <li><a href="./index.html" class="nav__link">Главная</a></li>
-          <li><a href="./courses.html" class="nav__link">Курсы</a></li>
-          <li><a href="./about.html" class="nav__link">О нас</a></li>
-          <li><a href="./contacts.html" class="nav__link">Контакты</a></li>
+          <li><a href="./index.html" class="nav__link" data-i18n="nav.home">Главная</a></li>
+          <li><a href="./courses.html" class="nav__link" data-i18n="nav.courses">Курсы</a></li>
+          <li><a href="./about.html" class="nav__link" data-i18n="nav.about">О нас</a></li>
+          <li><a href="./contacts.html" class="nav__link" data-i18n="nav.contacts">Контакты</a></li>
         </ul>
+        <div class="lang-switcher" aria-label="Выбор языка"></div>
         <button class="nav__toggle" aria-label="Меню">
           <span></span>
           <span></span>
@@ -40,8 +41,8 @@
   <main>
     <section class="page-hero" id="hero">
       <div class="container animate-on-scroll">
-        <h1>Международная Академия Массажного Искусства МИР</h1>
-        <p>Подготовка специалистов по восстановлению организма по авторской методике МИР.</p>
+        <h1>Международная Академия Массажного Искусства и реабилитации «МИР»</h1>
+        <p>Здоровье. Массаж. Интеллект. Развитие. Рост. Масштаб. Учим не делать массаж — лечить людей.</p>
       </div>
     </section>
 
@@ -52,16 +53,48 @@
             <img src="images/team-banner.png" alt="Команда Академии МИР" class="img-styled">
           </div>
           <div>
-            <h2>Обучение, которое меняет профессию</h2>
-            <p>Академия МИР обучает специалистов по восстановлению организма. Мы учим не просто делать массаж, а диагностировать нарушения в организме и работать с причиной заболеваний.</p>
-            <p>Обучение включает:</p>
+            <h2>Восточная школа, которая растёт через поколения</h2>
+            <p>Это система, где 16 методик, 6 диагностик и философия восточной медицины собраны в одну модель обучения — от учителя к ученику.</p>
+            <p>Ученики практикуют на живых пациентах, проходят опыт реальной клиники, ведут сложные случаи и видят результат своими руками. Профессия работает в любой стране.</p>
+            <p>Учителями становятся только те, кто прошёл путь МИР: обучение → работа 2–3 года → минимум 700 пациентов → экзамен → передача знаний следующим поколениям.</p>
             <ul>
-              <li>16 лечебных методик</li>
-              <li>6 диагностических систем</li>
-              <li>практику на реальных пациентах</li>
+              <li>обучение с нуля до профессионала — месячные и годовые программы;</li>
+              <li>повышение квалификации: новые методики и бизнес-обучение;</li>
+              <li>новая профессия для врачей, медсестёр, тренеров и педагогов физкультуры;</li>
+              <li>онлайн и офлайн, поддержка после выпуска по диагностике и лечению.</li>
             </ul>
-            <p>Выпускники Академии могут открыть собственную практику, работать в клиниках, реабилитационных центрах и spa по всему миру.</p>
           </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--alt">
+      <div class="container">
+        <div class="section-title animate-on-scroll">
+          <h2>Успехи учеников</h2>
+          <p>Реальные кейсы, истории и благодарности — не обещания, а практика</p>
+        </div>
+        <div class="stats-block__grid">
+          <div class="stats-block__item animate-on-scroll">
+            <h3>7</h3>
+            <p>поколений массажистов</p>
+          </div>
+          <div class="stats-block__item animate-on-scroll">
+            <h3>4 500+</h3>
+            <p>выпускников в СНГ и ближнем зарубежье</p>
+          </div>
+          <div class="stats-block__item animate-on-scroll">
+            <h3>35+</h3>
+            <p>клиник открыто учениками</p>
+          </div>
+          <div class="stats-block__item animate-on-scroll">
+            <h3>70%</h3>
+            <p>усилили практику и повысили чек</p>
+          </div>
+        </div>
+        <div class="about-page__mission animate-on-scroll" style="margin-top: 32px;">
+          <h2>Модули обучения</h2>
+          <p>Анатомия, техники, психология пациента, психология продаж, сервис на миллион, работа с клиентами, маркетинг. Личный рост и развитие бизнеса. После выпуска — помощь по диагностике и лечению пациента.</p>
         </div>
       </div>
     </section>
@@ -79,7 +112,7 @@
             </div>
             <div class="course-card__content">
               <h3>Базовый курс лечебного массажа</h3>
-              <p>Обучение с нуля. Освоение основ анатомии, техники лечебного массажа и базовой диагностики.</p>
+              <p>С нуля до профессионала. Месячные и годовые программы: анатомия, техники, диагностика, практика на пациентах.</p>
             </div>
           </div>
 
@@ -99,7 +132,7 @@
             </div>
             <div class="course-card__content">
               <h3>Повышение квалификации массажистов</h3>
-              <p>Углублённая практика, разбор сложных случаев и освоение дополнительных методик.</p>
+              <p>От новых методик до бизнес-обучения. Для действующих специалистов, врачей-реабилитологов, ортопедов, медсестёр и тренеров.</p>
             </div>
           </div>
 
@@ -129,7 +162,17 @@
             </div>
             <div class="course-card__content">
               <h3>Курс диагностики организма</h3>
-              <p>Изучение диагностических протоколов МИР для выявления первопричин заболеваний.</p>
+              <p>Диагностические протоколы МИР: выявить первопричину и собрать план лечения под кураторством старшего специалиста.</p>
+            </div>
+          </div>
+
+          <div class="course-card animate-on-scroll">
+            <div class="course-card__image">
+              <img src="images/instructor-thumbs.png" alt="Новая профессия для медиков">
+            </div>
+            <div class="course-card__content">
+              <h3>Новая профессия для медиков</h3>
+              <p>Для реабилитологов, ортопедов, медсестёр, терапевтов, фитнес-тренеров и педагогов физкультуры — онлайн и офлайн.</p>
             </div>
           </div>
         </div>
@@ -233,6 +276,7 @@
     </div>
   </footer>
 
+  <script src="js/i18n.js" defer></script>
   <script src="js/main.js" defer></script>
   <script src="js/animations.js" defer></script>
 </body>

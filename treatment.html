@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta http-equiv="Content-Security-Policy" content="default-src 'self'; base-uri 'self'; object-src 'none'; frame-src 'self' https://mirbonus.bitrix24site.ru https://www.google.com https://www.google.com/maps https://maps.google.com; img-src 'self' data: https:; style-src 'self' 'unsafe-inline' https:; script-src 'self' https:; connect-src 'self' https:; upgrade-insecure-requests">
   <meta name="referrer" content="strict-origin-when-cross-origin">
-  <meta name="description" content="Клиники восстановления здоровья МИР — комплексное восстановление организма без лекарств и операций. 16 лечебных методик, 6 диагностических протоколов.">
+  <meta name="description" content="Клиники МИР — восточное лечение сложных случаев: 16 методик, 6 диагностик, программы под уникальный рисунок болезни, результат с первого сеанса.">
   <meta property="og:title" content="Лечение — Клиники МИР">
   <meta property="og:description" content="Комплексное восстановление организма: висцеральная терапия, позвоночник, реабилитация.">
   <meta property="og:type" content="website">
@@ -23,11 +23,12 @@
       </a>
       <nav class="nav">
         <ul class="nav__list">
-          <li><a href="./index.html" class="nav__link">Главная</a></li>
-          <li><a href="./courses.html" class="nav__link">Курсы</a></li>
-          <li><a href="./about.html" class="nav__link">О нас</a></li>
-          <li><a href="./contacts.html" class="nav__link">Контакты</a></li>
+          <li><a href="./index.html" class="nav__link" data-i18n="nav.home">Главная</a></li>
+          <li><a href="./courses.html" class="nav__link" data-i18n="nav.courses">Курсы</a></li>
+          <li><a href="./about.html" class="nav__link" data-i18n="nav.about">О нас</a></li>
+          <li><a href="./contacts.html" class="nav__link" data-i18n="nav.contacts">Контакты</a></li>
         </ul>
+        <div class="lang-switcher" aria-label="Выбор языка"></div>
         <button class="nav__toggle" aria-label="Меню">
           <span></span>
           <span></span>
@@ -41,7 +42,7 @@
     <section class="page-hero" id="hero">
       <div class="container animate-on-scroll">
         <h1>Клиники восстановления здоровья МИР</h1>
-        <p>Комплексное восстановление организма без лекарств и операций на основе авторской методики МИР.</p>
+        <p>Восточное лечение сложных случаев: 16 методик одновременно, 6 видов диагностики, результат с первого сеанса.</p>
       </div>
     </section>
 
@@ -49,18 +50,43 @@
       <div class="container">
         <div class="content-with-image animate-on-scroll">
           <div>
-            <h2>Комплексный подход к здоровью</h2>
-            <p>Клиники МИР специализируются на комплексном восстановлении организма. Мы не просто снимаем симптомы — мы выявляем первопричину заболевания через комплексную диагностику и восстанавливаем организм системно.</p>
-            <p>В основе работы клиник лежит авторская методика МИР, которая объединяет:</p>
-            <ul>
-              <li>16 лечебных методик</li>
-              <li>6 диагностических протоколов</li>
-            </ul>
-            <p>Такой подход позволяет работать со сложными случаями и запускать естественные процессы саморегуляции организма.</p>
+            <h2>Мы не снимаем боль — мы устраняем причину</h2>
+            <p>Клиники МИР специализируются на сложных случаях: грыжи, протрузии, панические атаки, давление, бессонница, невралгии, пост-инсульт, пост-кома, сколиозы, детские патологии и комплексные состояния.</p>
+            <p>Шесть видов диагностики помогают найти первопричину — мышцу, орган, нерв, диафрагму или структурное смещение, которое запускает весь «букет симптомов».</p>
+            <p>Шестнадцать методик работают вместе: висцеральная и мануальная терапия, медицинский массаж, восточные практики, работа с диафрагмой, парафин, фитобочки, хиджама, пиявки, тайские и китайские техники, физиотерапия и советский комплекс реабилитации.</p>
+            <p>Эффект — с первого сеанса. Результат закрепляется курсом. Это подход, который возвращает тело, в котором снова легко жить.</p>
           </div>
           <div class="content-with-image__img">
             <img src="images/mentor-student.png" alt="Прием в клинике МИР" class="img-styled">
           </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--alt">
+      <div class="container">
+        <div class="section-title animate-on-scroll">
+          <h2>Как мы возвращаем здоровье</h2>
+          <p>Мы не продаём массаж — мы работаем с уникальным рисунком болезни</p>
+        </div>
+        <div class="mir-steps animate-on-scroll">
+          <div class="mir-steps__grid">
+            <div class="mir-step">1. Полная пятиступенчатая диагностика организма</div>
+            <div class="mir-step">2. План лечения под кураторством старшего массажиста</div>
+            <div class="mir-step">3. Одобрение доктором-куратором или доктором Миркамилем лично</div>
+            <div class="mir-step">4. Курс по базе историй выздоровления методики МИР</div>
+          </div>
+        </div>
+        <div class="about-page__mission animate-on-scroll" style="margin-top: 32px;">
+          <h2>Что получает пациент</h2>
+          <ul>
+            <li>Комплексные программы полного восстановления под ваш случай</li>
+            <li>Индивидуальный подход и план терапии</li>
+            <li>Уменьшение боли, восстановление подвижности, улучшение зрения, настроения и самочувствия</li>
+            <li>Уютные клиники, профессиональные руки, забота и сервис all inclusive</li>
+            <li>Контроль ведущего специалиста со стажем более 50 000 процедур</li>
+          </ul>
+          <p>К нам приходят за помощью — с болью, страхами и надеждой. Если заболевание вне наших полномочий, честно направим к профильному специалисту.</p>
         </div>
       </div>
     </section>
@@ -148,7 +174,27 @@
             </div>
             <div class="course-card__content">
               <h3>Комплексная программа восстановления организма</h3>
-              <p>Индивидуальный протокол восстановления с учетом всех систем организма.</p>
+              <p>Индивидуальный протокол: травмы, обострения и профилактика. Теплолечение, физиотерапия, хиджама в системе МИР.</p>
+            </div>
+          </div>
+
+          <div class="course-card animate-on-scroll">
+            <div class="course-card__image">
+              <img src="images/collaboration.png" alt="Теплолечение">
+            </div>
+            <div class="course-card__content">
+              <h3>Фитобочка и парафинотерапия</h3>
+              <p>Теплолечение и восстановление циркуляции крови в комплексном протоколе МИР.</p>
+            </div>
+          </div>
+
+          <div class="course-card animate-on-scroll">
+            <div class="course-card__image">
+              <img src="images/office-desk.png" alt="Хиджама">
+            </div>
+            <div class="course-card__content">
+              <h3>Хиджама и физиотерапия</h3>
+              <p>Восточные и реабилитационные практики в системе восстановления организма.</p>
             </div>
           </div>
         </div>
@@ -306,6 +352,7 @@
     </div>
   </footer>
 
+  <script src="js/i18n.js" defer></script>
   <script src="js/main.js" defer></script>
   <script src="js/animations.js" defer></script>
 </body>

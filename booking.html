@@ -23,10 +23,11 @@
       </a>
       <nav class="nav">
         <ul class="nav__list">
-          <li><a href="./index.html#hero" class="nav__link">Главная</a></li>
-          <li><a href="./index.html#education" class="nav__link">Обучение</a></li>
-          <li><a href="./index.html#contact" class="nav__link">Контакты</a></li>
+          <li><a href="./index.html#hero" class="nav__link" data-i18n="nav.home">Главная</a></li>
+          <li><a href="./index.html#education" class="nav__link" data-i18n="hero.btn.education">Обучение</a></li>
+          <li><a href="./index.html#contact" class="nav__link" data-i18n="nav.contacts">Контакты</a></li>
         </ul>
+        <div class="lang-switcher" aria-label="Выбор языка"></div>
         <button class="nav__toggle" aria-label="Меню">
           <span></span>
           <span></span>
@@ -91,6 +92,7 @@
     <a class="mir-mobile-cta__btn mir-mobile-cta__btn--primary" href="./booking.html">Запись</a>
   </div>
 
+  <script src="js/i18n.js" defer></script>
   <script src="js/main.js" defer></script>
   <script src="js/animations.js" defer></script>
   <script src="js/booking.js" defer></script>
