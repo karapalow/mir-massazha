@@ -9,21 +9,23 @@
   const SHOWN_KEY = "mir_discount_popup_shown_session";
 
   const getSessionId = () => {
-    let id = sessionStorage.getItem(SESSION_KEY);
-    if (!id) {
-      id = `${Date.now()}_${Math.random().toString(16).slice(2)}`;
-      sessionStorage.setItem(SESSION_KEY, id);
-    }
-    return id;
+    try {
+      let id = sessionStorage.getItem(SESSION_KEY);
+      if (!id) {
+        id = `${Date.now()}_${Math.random().toString(16).slice(2)}`;
+        sessionStorage.setItem(SESSION_KEY, id);
+      }
+      return id;
+    } catch { return "nostorage"; }
   };
 
   const isShownThisSession = () => {
     const sessionId = getSessionId();
-    return localStorage.getItem(SHOWN_KEY) === sessionId;
+    try { return localStorage.getItem(SHOWN_KEY) === sessionId; } catch { return true; }
   };
 
   const markShownThisSession = () => {
-    localStorage.setItem(SHOWN_KEY, getSessionId());
+    try { localStorage.setItem(SHOWN_KEY, getSessionId()); } catch { /* storage unavailable */ }
   };
 
   const open = () => {

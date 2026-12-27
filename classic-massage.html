@@ -4,17 +4,22 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta http-equiv="Content-Security-Policy" content="default-src 'self'; base-uri 'self'; object-src 'none'; frame-src 'self' https://mirbonus.bitrix24site.ru; img-src 'self' data: https:; style-src 'self' 'unsafe-inline' https:; script-src 'self' https:; connect-src 'self' https:; upgrade-insecure-requests">
+  <meta name="theme-color" content="#0b2618">
   <meta name="referrer" content="strict-origin-when-cross-origin">
   <meta name="description" content="Курс классического массажа в Ташкенте. Школа Мир Массажа. 72 часа, от 3 500 000 so'm. Практика с первого дня.">
   <meta name="keywords" content="классический массаж Ташкент, обучение массажу Узбекистан, курсы массажа">
   <meta property="og:title" content="Классический массаж — Мир Массажа">
   <meta property="og:type" content="website">
-  <meta property="og:image" content="images/logo.png">
-  <meta name="theme-color" content="#134126">
   <title>Классический массаж — Мир Массажа | Ташкент</title>
-  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/style.css?v=4">
+  <meta name="robots" content="index, follow, max-image-preview:large">
+  <meta property="og:description" content="Курс классического массажа в Ташкенте. Школа Мир Массажа. 72 часа, от 3 500 000 so&#x27;m. Практика с первого дня.">
+  <meta property="og:locale" content="ru_RU">
+  <meta property="og:site_name" content="МИР">
+  <meta name="twitter:card" content="summary">
 </head>
 <body>
+  <a class="skip-link" href="#main">К содержимому</a>
   <header class="header" id="header">
     <div class="header__inner container">
       <a href="./index.html" class="header__logo-link">
@@ -38,7 +43,7 @@
     </div>
   </header>
 
-  <main>
+  <main id="main">
     <section class="page-hero" id="hero">
       <div class="container animate-on-scroll">
         <h1>Классический массаж</h1>
@@ -51,7 +56,7 @@
         <div class="course-detail__content">
           <div class="content-with-image animate-on-scroll" style="margin-bottom: 48px;">
             <div class="content-with-image__img">
-              <img src="images/massage-training.png" alt="Практика классического массажа" class="img-styled">
+              <img loading="lazy" decoding="async" src="images/massage-training.png" alt="Практика классического массажа" class="img-styled">
             </div>
             <div>
               <h2>О курсе</h2>
@@ -119,7 +124,7 @@
         <div class="footer__brand">
           <h3>Мир Массажа</h3>
           <p>Школа массажа в Ташкенте. Профессиональное обучение с 2016 года.</p>
-          <p class="footer__address">г. Ташкент, ул. Навои, 15</p>
+          <p class="footer__address">г. Ташкент, ул. Ахмада Дониша, 26б</p>
           <p class="footer__hours">Пн–Пт: 9:00–20:00, Сб: 10:00–18:00</p>
           <div class="footer__social">
             <a href="https://t.me/mirmassazha_uz" target="_blank" rel="noopener" aria-label="Telegram">✈️</a>
@@ -150,8 +155,11 @@
     </div>
   </footer>
 
-  <script src="js/i18n.js" defer></script>
+  <script src="js/i18n-phrases.js?v=4" defer></script>
+  <script src="js/i18n.js?v=4" defer></script>
   <script src="js/main.js" defer></script>
   <script src="js/animations.js" defer></script>
+  <script src="js/enhance.js" defer></script>
+  <script src="js/features.js" defer></script>
 </body>
 </html>

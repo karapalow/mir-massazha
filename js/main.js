@@ -39,29 +39,6 @@ document.addEventListener("DOMContentLoaded", () => {
     return scrollToElement(target, behavior);
   };
 
-  // Mobile nav toggle (class-based). This is intentionally minimal and doesn't prevent scrolling.
-  if (navToggle && navList) {
-    if (!navToggle.getAttribute("aria-controls") && navList.id) {
-      navToggle.setAttribute("aria-controls", navList.id);
-    }
-    navToggle.setAttribute("aria-expanded", "false");
-    navToggle.addEventListener("click", () => {
-      const isOpen = navList.classList.toggle("nav__list--open");
-      navToggle.setAttribute("aria-expanded", String(isOpen));
-    });
-  }
-
-  // Close the mobile dropdown after clicking a nav item.
-  // This prevents the header from feeling "expanded" after navigation.
-  if (navList) {
-    navList.addEventListener("click", (e) => {
-      const clickedLink = e.target?.closest?.("a");
-      if (!clickedLink) return;
-      navList.classList.remove("nav__list--open");
-      navToggle?.setAttribute("aria-expanded", "false");
-    });
-  }
-
   // Handle deep-links / reloads with location.hash.
   if (window.location.hash) {
     // Wait a tick for layout (sticky header height) to settle.

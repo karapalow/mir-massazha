@@ -19,8 +19,8 @@ document.addEventListener("DOMContentLoaded", () => {
   ];
 
   const BRANCHES = [
-    { id: "tashkent", city: "Ташкент", title: "Филиал МИР — Ташкент", address: "пл. Хамида Алимджана, 13а" },
-    { id: "samarkand", city: "Самарканд", title: "Филиал МИР — Самарканд", address: "ул. Амира Тимура, 103Б" },
+    { id: "tashkent", city: "Ташкент", title: "Филиал МИР — Ташкент", address: "ул. Ахмада Дониша, 26б" },
+    { id: "samarkand", city: "Самарканд", title: "Филиалы МИР — Самарканд", address: "ул. Амира Тимура, 103Б и 86а" },
     { id: "sairam", city: "Сайрам / Шымкент", title: "Филиал МИР — Сайрам", address: "Амира Темира 237/4" },
     { id: "online", city: "Онлайн", title: "Онлайн‑центр МИР", address: "Zoom / Telegram / WhatsApp" }
   ];
@@ -245,7 +245,7 @@ document.addEventListener("DOMContentLoaded", () => {
       h(`
         <div class="mir-booking__step-title"><strong>Шаг 4.</strong> Дата и время</div>
         <div class="mir-choice-grid" style="margin-top: 12px; grid-template-columns: minmax(0,0.5fr) minmax(0,0.5fr);">
-          <div class="mir-card" style="border-radius: 18px; padding: 12px; background: #fff; border: 1px solid rgba(15,23,42,0.08);">
+          <div class="mir-card" style="border-radius: 18px; padding: 12px; background: #fff; border: 1px solid rgba(11,38,24,0.08);">
             <div style="font-weight:900; margin-bottom:8px;">Даты</div>
             <div style="display:grid; gap:8px;">
               ${slots
@@ -256,7 +256,7 @@ document.addEventListener("DOMContentLoaded", () => {
                 .join("")}
             </div>
           </div>
-          <div class="mir-card" style="border-radius: 18px; padding: 12px; background: #fff; border: 1px solid rgba(15,23,42,0.08);">
+          <div class="mir-card" style="border-radius: 18px; padding: 12px; background: #fff; border: 1px solid rgba(11,38,24,0.08);">
             <div style="font-weight:900; margin-bottom:8px;">Время</div>
             <div style="display:grid; grid-template-columns: repeat(2, minmax(0,1fr)); gap: 8px;">
               ${day.times
@@ -329,7 +329,7 @@ document.addEventListener("DOMContentLoaded", () => {
       persistBookingForCabinet();
       h(`
         <div class="mir-booking__step-title"><strong>Шаг 6.</strong> Премиум‑подтверждение</div>
-        <div style="margin-top:10px; border-radius: 18px; padding: 14px 12px; border: 1px solid rgba(37,99,235,0.16); background: linear-gradient(135deg, rgba(37,99,235,0.12), rgba(255,255,255,0.92));">
+        <div style="margin-top:10px; border-radius: 18px; padding: 14px 12px; border: 1px solid rgba(22,135,74,0.16); background: linear-gradient(135deg, rgba(22,135,74,0.12), rgba(255,255,255,0.92));">
           <div style="font-weight:900;">Готово. Оставьте контакты — и подтвердите заявку.</div>
           <div style="margin-top:6px; color:#334155; font-size:14px;">WhatsApp откроется с уже заполненным сообщением.</div>
         </div>
@@ -346,7 +346,7 @@ document.addEventListener("DOMContentLoaded", () => {
         <div style="display:flex; gap: 10px; flex-wrap: wrap; margin-top: 12px;">
           <a class="btn btn--primary" href="${buildWaUrl()}" target="_blank" rel="noopener">Подтвердить в WhatsApp</a>
           <a class="btn btn--secondary" href="https://t.me/mirmassazha_uz" target="_blank" rel="noopener">Написать в Telegram</a>
-          <a class="btn btn--secondary" href="./account.html" style="border-color: rgba(37, 99, 235, 0.35);">Открыть кабинет</a>
+          <a class="btn btn--secondary" href="./account.html" style="border-color: rgba(22,135,74, 0.35);">Открыть кабинет</a>
         </div>
         <div style="margin-top:10px; font-size:12px; color:#6b7280;">
           Примечание: провайдеры оплат подключаются позже. Сейчас — UX‑слой и сбор заявки.
